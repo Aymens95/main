@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A polished personal website ready for GitHub Pages.">
+    <title>Your Name | Digital Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas id="signalCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark">YN</span>
+        <span>Your Name</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio / Projects / Notes</p>
+          <h1 id="hero-title">Your Name</h1>
+          <p class="hero-copy">
+            I build useful digital things with a focus on clear design, dependable systems,
+            and ideas that feel good to use.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#work">View Work</a>
+            <a class="button secondary" href="mailto:hello@example.com">Email Me</a>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#work" aria-label="Skip to featured work">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section intro-band" aria-label="Highlights">
+        <div class="metric">
+          <strong>08</strong>
+          <span>Featured projects</span>
+        </div>
+        <div class="metric">
+          <strong>24/7</strong>
+          <span>Curious by default</span>
+        </div>
+        <div class="metric">
+          <strong>100%</strong>
+          <span>GitHub Pages ready</span>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Work</p>
+          <h2 id="work-title">Projects worth opening.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-media media-one"></div>
+            <div class="project-body">
+              <p class="project-type">Web App</p>
+              <h3>Project Atlas</h3>
+              <p>A focused dashboard concept for turning scattered data into crisp daily decisions.</p>
+              <a href="#" aria-label="Open Project Atlas">Open Project</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media media-two"></div>
+            <div class="project-body">
+              <p class="project-type">Creative Tool</p>
+              <h3>Signal Studio</h3>
+              <p>An interactive workspace for sketching, organizing, and shipping ideas faster.</p>
+              <a href="#" aria-label="Open Signal Studio">Open Project</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media media-three"></div>
+            <div class="project-body">
+              <p class="project-type">Automation</p>
+              <h3>Quiet Systems</h3>
+              <p>Small utilities that remove busywork and keep the important stuff visible.</p>
+              <a href="#" aria-label="Open Quiet Systems">Open Project</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2 id="about-title">A short version of the story.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Replace this with a few lines about who you are, what you make, and what kind of
+            problems you like solving. Keep it specific. People remember texture.
+          </p>
+          <p>
+            This layout works for a developer, designer, student, creator, freelancer, or a
+            small personal brand. Everything is static, responsive, and easy to edit.
+          </p>
+        </div>
+      </section>
+
+      <section class="section contact-band" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Let us build the next thing.</h2>
+        </div>
+        <a class="button primary" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Your Name</span>
+      <span>Built for GitHub Pages</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
